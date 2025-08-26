@@ -41,10 +41,12 @@ I help businesses and professionals make sense of their data using tools like:
 
 Here are some of my projects, grouped by tools used:
 
-- <img src="https://img.icons8.com/color/24/000000/microsoft-excel-2019.png" alt="Excel Logo" /> [Excel Projects](https://github.com/datadriveniyanu?tab=repositories&q=excel)
-- <img src="https://img.icons8.com/color/24/000000/sql.png" alt="SQL Logo" /> [SQL Projects](https://github.com/datadriveniyanu?tab=repositories&q=sql)
-- <img src="https://img.icons8.com/color/24/000000/power-bi.png" alt="Power BI Logo" /> [Power BI Projects](https://github.com/datadriveniyanu?tab=repositories&q=powerbi)
-- <img src="https://img.icons8.com/color/24/000000/tableau-software.png" alt="Tableau Logo" /> [Tableau Projects](https://github.com/datadriveniyanu?tab=repositories&q=tableau)
+- <img src="https://img.icons8.com/color/24/microsoft-excel-2019.png" alt="Excel Logo" /> [Excel Projects](https://github.com/datadriveniyanu?tab=repositories&q=excel)  
+- <img src="https://img.icons8.com/color/24/sql.png" alt="SQL Logo" /> [SQL Projects](https://github.com/datadriveniyanu?tab=repositories&q=sql)  
+- <img src="https://img.icons8.com/color/24/power-bi.png" alt="Power BI Logo" /> [Power BI Projects](https://github.com/datadriveniyanu?tab=repositories&q=powerbi)  
+- <img src="https://img.icons8.com/color/24/tableau-software.png" alt="Tableau Logo" /> [Tableau Projects](https://github.com/datadriveniyanu?tab=repositories&q=tableau)  
+- <img src="https://img.icons8.com/color/24/google-data-studio.png" alt="Looker Studio Logo" /> [Looker Studio Projects](https://github.com/datadriveniyanu?tab=repositories&q=looker)
+  
 
 ---
 
